@@ -37,6 +37,8 @@
   td, th { border:1px solid var(--line); padding:4px 8px; text-align:center; }
   .ex { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:8px 0 18px; }
   .ex .cap { font-size:0.85rem; color:var(--muted); }
+  mark { background:#fff3a3; color:inherit; padding:1px 3px; border-radius:3px; }
+  @media (prefers-color-scheme: dark) { mark { background:#6b5a00; } }
   h3 { font-size:1.02rem; margin:26px 0 8px; }
   ul.plain { padding-left:1.1em; } ul.plain li { margin:4px 0; }
 </style>
@@ -45,7 +47,7 @@
 <div class="wrap">
   <div class="notice">
     <b>아카이브 사본</b> 이 페이지는 기획예산처 누리집에 게시된 보도자료를 원문 소실에 대비해 보존한 사본입니다.
-    본문은 원문 그대로이며, 화면 구성만 단순화했습니다. 담당 부서 연락처는 옮기지 않았습니다.<br>
+    본문은 원문 그대로이며, 화면 구성만 단순화했습니다. 담당 부서 연락처는 옮기지 않았습니다. 노란 음영은 사본에서 표시한 것으로 원문에는 없습니다.<br>
     원문(문서뷰어): <a class="src" href="https://www.mpb.go.kr/synapView/doc.html?fn=a3d32fbaf05044779e84b494b83fb048.hwpx&amp;rs=/upload/synap" target="_blank" rel="noopener">https://www.mpb.go.kr/synapView/doc.html?fn=a3d32fbaf05044779e84b494b83fb048.hwpx&amp;rs=/upload/synap</a><br>
     배포 2026-09-21 · 수집 2026-12-06 · 출처·저작권: 기획예산처
   </div>
@@ -60,7 +62,7 @@
     <p class="fn">1) 작성 및 교정작업을 거쳐 10월2일까지 공개 계획(국회제출일로부터 30일 이내)<br>2) 국가재정법 제9조에 따라 세입‧세출 운용상황 및 사업설명자료 공개에 관한 세부사항 규정</p>
     <p>정부는 「열린재정」(www.openfiscaldata.go.kr)과 각 부처 홈페이지를 통해 국민들에게 정부예산에 대한 사업설명자료를 공개하고 있으며, 특히 금년부터는 기존 국회확정예산에 대한 사업설명자료만 공개하던 것을 확대하여 국회에 제출한 정부예산안 단계부터 사업설명자료를 공개할 예정이다.</p>
     <p>정부는 투명하고 책임있는 재정운용을 위해서 국민 누구나 공개된 사업설명자료를 토대로 AI의 도움을 받아 쉽게 예산 분석을 할 수 있도록 할 계획이며, 특히 국회 예산심의에 앞서 정부예산안 단계의 사업설명자료부터 공개함으로써 더욱 효율적인 예산심의가 가능해질 것으로 기대한다.</p>
-    <p>이번 사업설명자료 양식 개편은 기존 양식이 AI가 읽기 어려운 형태의 표 양식 등으로 구성되어 있다는 지적이 제기됨에 따라 국가AI전략위원회와의 협의 등을 거쳐 AI가 읽기 쉬운 의미구조 중심 형태로 전환한 것으로서, 주요 개편사항은 ➊목차 재구성으로 정보의 위계구조 명확화, ➋예산총괄표 등의 셀병합 해제로 표 구조 단순화, ➌기존 자유서술형 양식을 정보 단위로 구획화(사업목적/사업내용/사업근거 등) 등이 있다.</p>
+    <p>이번 사업설명자료 양식 개편은 기존 양식이 AI가 읽기 어려운 형태의 표 양식 등으로 구성되어 있다는 지적이 제기됨에 따라 <mark>국가AI전략위원회와의 협의 등을 거쳐</mark> AI가 읽기 쉬운 의미구조 중심 형태로 전환한 것으로서, 주요 개편사항은 ➊목차 재구성으로 정보의 위계구조 명확화, ➋예산총괄표 등의 셀병합 해제로 표 구조 단순화, ➌기존 자유서술형 양식을 정보 단위로 구획화(사업목적/사업내용/사업근거 등) 등이 있다.</p>
     <p class="cap" style="text-align:center">&lt; 셀병합 해제 사례 예시 &gt;</p>
     <div class="ex"><div><div class="cap">【 현행 예시 】</div><table><tr><th colspan="2">2027년</th><th colspan="2">증감</th></tr><tr><th>요구안</th><th>조정안(B)</th><th>(B-A)</th><th>(B-A)/A</th></tr><tr><td>7,000</td><td>6,000</td><td>1,000</td><td>20.0</td></tr></table></div><div>⇨</div><div><div class="cap">【 개편안 예시 】</div><table><tr><th>2027년<br>요구액</th><th>2027년<br>정부안(B)</th><th>증감액<br>(B-A)</th><th>증감률<br>(B-A)/A</th></tr><tr><td>7,000</td><td>6,000</td><td>1,000</td><td>20.0</td></tr></table></div></div>
     <p>이로써 기획예산처는 ’26년 예산부터 사업설명자료의 내용을 대폭 확대*하는 양식 개편을 실시한 것에 이어서(’26.2.4.보도자료), ’27년 예산안부터는 AI가 읽기 쉬운 양식으로 형태를 전환하여 재정운용의 투명성을 더욱 강화하였다.</p>
